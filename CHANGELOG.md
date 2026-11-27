@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-18)
+## Unreleased (2026-11-27)
 
 <section class="features">
 
 ### Features
 
+-   [`76625da`](https://github.com/stdlib-js/stdlib/commit/76625da6544c983b37ccbea34a25b697da34260a) - add `forEach` method to `array/uint64` [(#15371)](https://github.com/stdlib-js/stdlib/pull/15371)
 -   [`b20463e`](https://github.com/stdlib-js/stdlib/commit/b20463e4c005028a19fac294e7cccd6da2b17eec) - add `findLastIndex` method to `array/uint64` [(#15093)](https://github.com/stdlib-js/stdlib/pull/15093)
 -   [`355c33d`](https://github.com/stdlib-js/stdlib/commit/355c33d2f29c7aab23189fcfa40b5b91d6c6a547) - add `findLast` method to `array/uint64` [(#15080)](https://github.com/stdlib-js/stdlib/pull/15080)
 -   [`cfe86c9`](https://github.com/stdlib-js/stdlib/commit/cfe86c904c8444366325368310ff1b032af7f47b) - add `findIndex` method to `array/uint64` [(#14298)](https://github.com/stdlib-js/stdlib/pull/14298)
@@ -42,6 +43,7 @@
 
 <details>
 
+-   [`76625da`](https://github.com/stdlib-js/stdlib/commit/76625da6544c983b37ccbea34a25b697da34260a) - **feat:** add `forEach` method to `array/uint64` [(#15371)](https://github.com/stdlib-js/stdlib/pull/15371) _(by Divit Jain, Athan Reines)_
 -   [`b20463e`](https://github.com/stdlib-js/stdlib/commit/b20463e4c005028a19fac294e7cccd6da2b17eec) - **feat:** add `findLastIndex` method to `array/uint64` [(#15093)](https://github.com/stdlib-js/stdlib/pull/15093) _(by Divit Jain)_
 -   [`9880230`](https://github.com/stdlib-js/stdlib/commit/988023056a9a8ba063d8e7cacc1ca864023de05f) - **test:** fix description [(#16625)](https://github.com/stdlib-js/stdlib/pull/16625) _(by Philipp Burckhardt)_
 -   [`355c33d`](https://github.com/stdlib-js/stdlib/commit/355c33d2f29c7aab23189fcfa40b5b91d6c6a547) - **feat:** add `findLast` method to `array/uint64` [(#15080)](https://github.com/stdlib-js/stdlib/pull/15080) _(by Divit Jain, Athan Reines)_
