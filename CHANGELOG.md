@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`91d464d`](https://github.com/stdlib-js/stdlib/commit/91d464d412d638e96fb037dc0aa1beccd1b70481) - add `join` method to `array/uint64` [(#15678)](https://github.com/stdlib-js/stdlib/pull/15678)
 -   [`5cae5c4`](https://github.com/stdlib-js/stdlib/commit/5cae5c4d8cda3923ed66c5123d9bd2ddab6bf086) - add `indexOf` method to `array/uint64` [(#15442)](https://github.com/stdlib-js/stdlib/pull/15442)
 -   [`1309e9c`](https://github.com/stdlib-js/stdlib/commit/1309e9cfafab03509dd186e5934bba07f895c97a) - add `includes` method to `array/uint64` [(#15416)](https://github.com/stdlib-js/stdlib/pull/15416)
 -   [`76625da`](https://github.com/stdlib-js/stdlib/commit/76625da6544c983b37ccbea34a25b697da34260a) - add `forEach` method to `array/uint64` [(#15371)](https://github.com/stdlib-js/stdlib/pull/15371)
@@ -45,6 +46,7 @@
 
 <details>
 
+-   [`91d464d`](https://github.com/stdlib-js/stdlib/commit/91d464d412d638e96fb037dc0aa1beccd1b70481) - **feat:** add `join` method to `array/uint64` [(#15678)](https://github.com/stdlib-js/stdlib/pull/15678) _(by Divit Jain, Athan Reines)_
 -   [`5cae5c4`](https://github.com/stdlib-js/stdlib/commit/5cae5c4d8cda3923ed66c5123d9bd2ddab6bf086) - **feat:** add `indexOf` method to `array/uint64` [(#15442)](https://github.com/stdlib-js/stdlib/pull/15442) _(by Divit Jain, Athan Reines)_
 -   [`1309e9c`](https://github.com/stdlib-js/stdlib/commit/1309e9cfafab03509dd186e5934bba07f895c97a) - **feat:** add `includes` method to `array/uint64` [(#15416)](https://github.com/stdlib-js/stdlib/pull/15416) _(by Divit Jain, Athan Reines)_
 -   [`76625da`](https://github.com/stdlib-js/stdlib/commit/76625da6544c983b37ccbea34a25b697da34260a) - **feat:** add `forEach` method to `array/uint64` [(#15371)](https://github.com/stdlib-js/stdlib/pull/15371) _(by Divit Jain, Athan Reines)_
