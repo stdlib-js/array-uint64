@@ -74,6 +74,7 @@
     "@stdlib/assert-is-boolean": "^0.2.3",
     "@stdlib/assert-is-equal-uint64array": "github:stdlib-js/assert-is-equal-uint64array#main",
     "@stdlib/assert-is-even": "^0.2.3",
+    "@stdlib/assert-is-iterator-like": "^0.2.3",
     "@stdlib/assert-is-uint64array": "github:stdlib-js/assert-is-uint64array#main",
     "@stdlib/bigint-ctor": "^0.2.3",
     "@stdlib/console-log-each": "^0.2.4",
