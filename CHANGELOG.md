@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`f448d24`](https://github.com/stdlib-js/stdlib/commit/f448d247eddf37311ab7d14b6f8f76afc0a65625) - add `lastIndexOf` method to `array/uint64` [(#15851)](https://github.com/stdlib-js/stdlib/pull/15851)
 -   [`428da20`](https://github.com/stdlib-js/stdlib/commit/428da20858d3f5fc1581c257738fb4d71c25a594) - add `keys` method to `array/uint64` [(#15820)](https://github.com/stdlib-js/stdlib/pull/15820)
 -   [`91d464d`](https://github.com/stdlib-js/stdlib/commit/91d464d412d638e96fb037dc0aa1beccd1b70481) - add `join` method to `array/uint64` [(#15678)](https://github.com/stdlib-js/stdlib/pull/15678)
 -   [`5cae5c4`](https://github.com/stdlib-js/stdlib/commit/5cae5c4d8cda3923ed66c5123d9bd2ddab6bf086) - add `indexOf` method to `array/uint64` [(#15442)](https://github.com/stdlib-js/stdlib/pull/15442)
@@ -47,6 +48,7 @@
 
 <details>
 
+-   [`f448d24`](https://github.com/stdlib-js/stdlib/commit/f448d247eddf37311ab7d14b6f8f76afc0a65625) - **feat:** add `lastIndexOf` method to `array/uint64` [(#15851)](https://github.com/stdlib-js/stdlib/pull/15851) _(by Divit Jain, Athan Reines)_
 -   [`428da20`](https://github.com/stdlib-js/stdlib/commit/428da20858d3f5fc1581c257738fb4d71c25a594) - **feat:** add `keys` method to `array/uint64` [(#15820)](https://github.com/stdlib-js/stdlib/pull/15820) _(by Divit Jain, Athan Reines)_
 -   [`91d464d`](https://github.com/stdlib-js/stdlib/commit/91d464d412d638e96fb037dc0aa1beccd1b70481) - **feat:** add `join` method to `array/uint64` [(#15678)](https://github.com/stdlib-js/stdlib/pull/15678) _(by Divit Jain, Athan Reines)_
 -   [`5cae5c4`](https://github.com/stdlib-js/stdlib/commit/5cae5c4d8cda3923ed66c5123d9bd2ddab6bf086) - **feat:** add `indexOf` method to `array/uint64` [(#15442)](https://github.com/stdlib-js/stdlib/pull/15442) _(by Divit Jain, Athan Reines)_
