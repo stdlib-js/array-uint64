@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-28)
+## Unreleased (2026-11-29)
 
 <section class="features">
 
 ### Features
 
+-   [`9094fd0`](https://github.com/stdlib-js/stdlib/commit/9094fd03e131c74e43b2190735a216b7a814214c) - add `map` method to `array/uint64` [(#15901)](https://github.com/stdlib-js/stdlib/pull/15901)
 -   [`f448d24`](https://github.com/stdlib-js/stdlib/commit/f448d247eddf37311ab7d14b6f8f76afc0a65625) - add `lastIndexOf` method to `array/uint64` [(#15851)](https://github.com/stdlib-js/stdlib/pull/15851)
 -   [`428da20`](https://github.com/stdlib-js/stdlib/commit/428da20858d3f5fc1581c257738fb4d71c25a594) - add `keys` method to `array/uint64` [(#15820)](https://github.com/stdlib-js/stdlib/pull/15820)
 -   [`91d464d`](https://github.com/stdlib-js/stdlib/commit/91d464d412d638e96fb037dc0aa1beccd1b70481) - add `join` method to `array/uint64` [(#15678)](https://github.com/stdlib-js/stdlib/pull/15678)
@@ -48,6 +49,7 @@
 
 <details>
 
+-   [`9094fd0`](https://github.com/stdlib-js/stdlib/commit/9094fd03e131c74e43b2190735a216b7a814214c) - **feat:** add `map` method to `array/uint64` [(#15901)](https://github.com/stdlib-js/stdlib/pull/15901) _(by Divit Jain, Athan Reines)_
 -   [`f448d24`](https://github.com/stdlib-js/stdlib/commit/f448d247eddf37311ab7d14b6f8f76afc0a65625) - **feat:** add `lastIndexOf` method to `array/uint64` [(#15851)](https://github.com/stdlib-js/stdlib/pull/15851) _(by Divit Jain, Athan Reines)_
 -   [`428da20`](https://github.com/stdlib-js/stdlib/commit/428da20858d3f5fc1581c257738fb4d71c25a594) - **feat:** add `keys` method to `array/uint64` [(#15820)](https://github.com/stdlib-js/stdlib/pull/15820) _(by Divit Jain, Athan Reines)_
 -   [`91d464d`](https://github.com/stdlib-js/stdlib/commit/91d464d412d638e96fb037dc0aa1beccd1b70481) - **feat:** add `join` method to `array/uint64` [(#15678)](https://github.com/stdlib-js/stdlib/pull/15678) _(by Divit Jain, Athan Reines)_

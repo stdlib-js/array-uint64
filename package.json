@@ -81,6 +81,7 @@
     "@stdlib/math-base-special-pow": "^0.3.1",
     "@stdlib/number-uint64-base-add": "github:stdlib-js/number-uint64-base-add#main",
     "@stdlib/number-uint64-base-assert-is-equal": "github:stdlib-js/number-uint64-base-assert-is-equal#main",
+    "@stdlib/utils-identity-function": "^0.2.3",
     "proxyquire": "^2.0.0",
     "tape": "git+https://github.com/kgryte/tape.git#fix/globby",
     "istanbul": "^0.4.1",
