@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-29)
+## Unreleased (2026-12-10)
 
 <section class="features">
 
@@ -49,6 +49,7 @@
 
 <details>
 
+-   [`394c606`](https://github.com/stdlib-js/stdlib/commit/394c606d69b53db5567e8835f4b1a7a333a8129f) - **refactor:** decouple `array/uint64` from `array/dtype` [(#17054)](https://github.com/stdlib-js/stdlib/pull/17054) _(by Abdul Kaium)_
 -   [`9094fd0`](https://github.com/stdlib-js/stdlib/commit/9094fd03e131c74e43b2190735a216b7a814214c) - **feat:** add `map` method to `array/uint64` [(#15901)](https://github.com/stdlib-js/stdlib/pull/15901) _(by Divit Jain, Athan Reines)_
 -   [`f448d24`](https://github.com/stdlib-js/stdlib/commit/f448d247eddf37311ab7d14b6f8f76afc0a65625) - **feat:** add `lastIndexOf` method to `array/uint64` [(#15851)](https://github.com/stdlib-js/stdlib/pull/15851) _(by Divit Jain, Athan Reines)_
 -   [`428da20`](https://github.com/stdlib-js/stdlib/commit/428da20858d3f5fc1581c257738fb4d71c25a594) - **feat:** add `keys` method to `array/uint64` [(#15820)](https://github.com/stdlib-js/stdlib/pull/15820) _(by Divit Jain, Athan Reines)_
@@ -87,8 +88,9 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
+-   Abdul Kaium
 -   Athan Reines
 -   Divit Jain
 -   Philipp Burckhardt
